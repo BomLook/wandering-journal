@@ -9,7 +9,7 @@ draft: false
 pin: 0
 toc: true
 lang: zh
-abbrlink: 'Arch-and-Compiler-extra1'
+abbrlink: 'arch-and-compiler-extra1'
 ---
 # 概述
 

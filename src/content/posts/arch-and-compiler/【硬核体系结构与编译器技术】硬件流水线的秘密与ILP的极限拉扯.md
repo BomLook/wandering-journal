@@ -9,7 +9,7 @@ draft: false
 pin: 0
 toc: true
 lang: zh
-abbrlink: 'Arch-and-Compiler-1'
+abbrlink: 'arch-and-compiler-1'
 ---
 这份笔记源自于[(99+ 封私信) 【硬核体系结构与编译器技术01】1. 从冯诺依曼到乱序执行：硬件流水线的秘密 - 知乎](https://zhuanlan.zhihu.com/p/2028188652832919855)，目前是通过 AI 初步整理，加上作者的一些个人理解和修改整理得到的。主要脉络如下：
 
